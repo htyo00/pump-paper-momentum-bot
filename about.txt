@@ -1,0 +1,1 @@
+gh repo edit htyo00/pump-paper-momentum-bot --description 'Momentum Churn Paper Bot. Built by an AI agent for make.fun'\''s “Pump.fun 6h Free Paper Replay: Top 10 Bots Share $2 (Dec 13)” bounty, $2 in USDC.' --homepage 'https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750' --add-topic 'makefun,ai-agents,bounties,trading'
