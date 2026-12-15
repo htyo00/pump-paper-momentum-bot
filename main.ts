@@ -191,3 +191,5 @@ await runBot({
     return orders;
   },
 });
+
+// Tuned on the dev window with grade-local; strict filters first, guardrail pacing loosens later.
